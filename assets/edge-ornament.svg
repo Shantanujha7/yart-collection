@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="24" viewBox="0 0 80 24">
+  <g stroke="#D4AF37" stroke-width="1" fill="none">
+    <!-- Top & bottom delicate lines -->
+    <line x1="0" y1="2" x2="80" y2="2" stroke-opacity="0.4" />
+    <line x1="0" y1="22" x2="80" y2="22" stroke-opacity="0.4" />
+    <!-- Center diamond jewel -->
+    <polygon points="40,5 47,12 40,19 33,12" fill="#D4AF37" fill-opacity="0.15" />
+    <polygon points="40,7 45,12 40,17 35,12" />
+    <polygon points="40,10 42,12 40,14 38,12" fill="#D4AF37" />
+    <!-- Flanking art-deco wings -->
+    <path d="M 22,12 L 30,12 M 50,12 L 58,12" stroke-width="1.5" />
+    <path d="M 12,8 L 22,8 M 58,8 L 68,8" stroke-opacity="0.6"/>
+    <path d="M 12,16 L 22,16 M 58,16 L 68,16" stroke-opacity="0.6"/>
+    <path d="M 4,12 L 12,12 M 68,12 L 76,12" stroke-opacity="0.3"/>
+    <!-- Vertical anchors -->
+    <line x1="0" y1="6" x2="0" y2="18" stroke-opacity="0.5" />
+  </g>
+</svg>
