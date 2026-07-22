@@ -3,398 +3,317 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>AVG Mixed-Use Resort Development</title>
-    <meta
-      name="description"
-      content="Premium landing page for AVG mixed-use resort development in Yablunytsya, Ivano-Frankivsk region, Ukraine."
-    >
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d1010'/%3E%3Cpath d='M5 23 14 7l4 7 3-5 6 14h-5l-2-5-3 5h-4l-2-5-3 5Z' fill='%23c9a55d'/%3E%3C/svg%3E">
-    <link rel="preload" href="assets/pdf/page-01.png" as="image">
+    <title>Yart Collection | Private Carpathian Living</title>
+    <meta name="description" content="Yart Collection brings hospitality, wellness, private living and dining together in the heart of the Carpathians.">
+    <meta name="theme-color" content="#efe5d3">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23775235'/%3E%3Cpath d='M8 9l8 8 8-8M16 17v8' fill='none' stroke='%23f4ead9' stroke-width='1.6'/%3E%3C/svg%3E">
+    <link rel="preload" href="assets/resort_exterior.png" as="image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <canvas id="terrain-canvas" aria-hidden="true"></canvas>
+    <div class="ambient-light" aria-hidden="true"></div>
+    <div class="page-intro" aria-hidden="true">
+      <div class="intro-monogram"><span>Y</span><i></i></div>
+      <p>Yart <em>Collection</em></p>
+      <small>Carpathians &middot; 48.31 N</small>
+    </div>
+
+    <nav class="page-rail" aria-label="Page progress">
+      <span class="rail-track"><i></i></span>
+      <a href="#home" data-section="home"><b>00</b><span>Arrival</span></a>
+      <a href="#story" data-section="story"><b>01</b><span>Philosophy</span></a>
+      <a href="#collection" data-section="collection"><b>02</b><span>Collection</span></a>
+      <a href="#rituals" data-section="rituals"><b>03</b><span>Rituals</span></a>
+      <a href="#place" data-section="place"><b>04</b><span>Place</span></a>
+      <a href="#contact" data-section="contact"><b>05</b><span>Enquire</span></a>
+    </nav>
 
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="AVG resort home">
-        <span class="brand-mark">AVG</span>
-        <span>Mountain Resort</span>
+      <a class="brand" href="#home" aria-label="Yart Collection home">
+        <span class="brand-mark">Y</span>
+        <span class="brand-name">Yart <i>Collection</i></span>
       </a>
       <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#location">
-          <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5" fill="#D4AF37" stroke="none"/></svg></span>
-          Location
-        </a>
-        <a href="#program">
-          <span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>
-          Program
-        </a>
-        <a href="#investment">
-          <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 12l10 10 10-10L12 2z"/></svg></span>
-          Investment
-        </a>
-        <a href="#timeline">
-          <span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 16 14" stroke-linecap="round"/></svg></span>
-          Timeline
-        </a>
+        <a href="#story">Our Story</a>
+        <a href="#collection">The Collection</a>
+        <a href="#rituals">Rituals</a>
+        <a href="#place">The Place</a>
+        <a href="#contact">Private Enquiry</a>
       </nav>
+      <a class="header-cta" href="#contact">Discover Yart <span aria-hidden="true">&#8599;</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
     </header>
 
-    <main id="top">
-      <section class="hero section-fill" aria-labelledby="hero-title">
-        <div class="hero-media" aria-hidden="true">
-          <img src="assets/golden_hour_hero.png" alt="">
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-media depth" data-depth="5">
+          <img src="assets/resort_exterior.png" alt="Warm timber mountain retreat overlooking the Carpathians" loading="eager">
         </div>
-        <div class="hero-layout">
-          <div class="hero-content reveal-on-scroll">
-            <p class="eyebrow">Yablunytsya Area / Ivano-Frankivsk Region / Ukraine</p>
-            <h1 id="hero-title">AVG <em>Mixed-Use</em> Resort Development</h1>
-            <p class="hero-copy">
-              A mountain hospitality destination shaped around calm, renewal, premium stays,
-              wellness, culture, and long-term resort value.
-            </p>
-            <div class="hero-actions" aria-label="Project highlights">
-              <a class="button primary creepy-button" href="#program">
-                <span class="creepy-eyes" aria-hidden="true">
-                  <span class="creepy-eye"><span class="creepy-pupil"></span></span>
-                  <span class="creepy-eye"><span class="creepy-pupil"></span></span>
-                </span>
-                <span class="button-label">Explore Program</span>
-              </a>
-              <a class="button secondary creepy-button" href="#investment">
-                <span class="creepy-eyes" aria-hidden="true">
-                  <span class="creepy-eye"><span class="creepy-pupil"></span></span>
-                  <span class="creepy-eye"><span class="creepy-pupil"></span></span>
-                </span>
-                <span class="button-label">View Highlights</span>
-              </a>
-            </div>
-          </div>
-          <div class="hero-showcase" aria-hidden="true">
-            <div class="showcase-stage">
-              <div class="showcase-rail"></div>
-              <figure class="showcase-card showcase-card-main">
-                <img src="assets/pdf/page-12.png" alt="">
-              </figure>
-              <figure class="showcase-card showcase-card-back">
-                <img src="assets/pdf/page-14.png" alt="">
-              </figure>
-              <figure class="showcase-card showcase-card-side">
-                <img src="assets/pdf/page-06.png" alt="">
-              </figure>
-              <div class="showcase-stat">
-                <span>Yablunytsya</span>
-                <strong>3D Resort Atlas</strong>
-              </div>
-            </div>
-          </div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-copy reveal">
+          <p class="eyebrow light">Private Carpathian Collection</p>
+          <h1 id="hero-title">Where the<br>Carpathian<br>horizon meets<br><em>your own.</em></h1>
+          <p class="hero-intro">A considered world of stays, homes, rituals and flavours, rooted in the soul of the Carpathians.</p>
+          <a class="button button-light" href="#collection">Explore the collection <span aria-hidden="true">&#8595;</span></a>
         </div>
-        <div class="hero-strip" aria-label="Development summary">
-          <article>
-            <span>50</span>
-            <p>page design and investment concept deck</p>
+        <div class="hero-signature" aria-hidden="true">Yart</div>
+        <p class="hero-location">Yablunytsya<br>Ukraine</p>
+        <div class="hero-compass" aria-hidden="true">
+          <span class="compass-ring"></span><b>Y</b><small>48.31 N&nbsp;&nbsp;24.48 E</small>
+        </div>
+      </section>
+
+      <section class="kpi-rail" aria-label="Project highlights">
+        <article class="kpi reveal">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 37 19 13l7 12 5-9 10 21M12 37h29"/></svg>
+          <strong data-count="50">50</strong><span>Hectares of nature</span>
+        </article>
+        <article class="kpi reveal">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 39V17l16-8 16 8v22M16 39V23h16v16M24 9v30"/></svg>
+          <strong data-count="4">4</strong><span>Curated worlds</span>
+        </article>
+        <article class="kpi reveal">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M24 13v12l8 5"/></svg>
+          <strong data-count="7">7</strong><span>Year vision</span>
+        </article>
+        <article class="kpi reveal">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M7 24h34M24 7c6 5 9 11 9 17s-3 12-9 17c-6-5-9-11-9-17s3-12 9-17Z"/></svg>
+          <strong data-count="4">4</strong><span>Regional gateways</span>
+        </article>
+      </section>
+
+      <section class="slogan-ribbon" aria-label="Yart philosophy">
+        <div class="marquee-track">
+          <span>Ancient roots. Modern comforts. Pure Carpathians.</span><i></i>
+          <span>Crafted by nature. Curated for you.</span><i></i>
+          <span>Tradition meets tranquility.</span><i></i>
+          <span>Ancient roots. Modern comforts. Pure Carpathians.</span><i></i>
+          <span>Crafted by nature. Curated for you.</span><i></i>
+          <span>Tradition meets tranquility.</span><i></i>
+        </div>
+      </section>
+
+      <section class="story section" id="story">
+        <div class="story-visual depth reveal" data-depth="7">
+          <img src="assets/golden_hour_hero.png" alt="Sunlit mountain home interior with warm natural materials">
+          <span class="image-note">A slower rhythm, shaped by light</span>
+        </div>
+        <div class="story-copy reveal">
+          <p class="eyebrow">The Yart philosophy</p>
+          <h2>Ancient roots.<br><em>Modern comforts.</em></h2>
+          <div class="copper-rule"></div>
+          <p class="lead">Yart Collection is a place to arrive fully and leave restored. Architecture follows the land, hospitality feels personal, and every experience carries the warmth of Ukrainian tradition.</p>
+          <p>Conscious spaces, tactile materials and a quiet sense of ceremony bring the resort together as one complete destination, designed for today and rooted for tomorrow.</p>
+          <a class="text-link" href="#place">Meet the Carpathians <span aria-hidden="true">&#8594;</span></a>
+        </div>
+        <blockquote class="story-quote reveal">&ldquo;Sleep under the stars,<br>wake to the soul of Ukraine.&rdquo;</blockquote>
+      </section>
+
+      <section class="collection section" id="collection" aria-labelledby="collection-title">
+        <header class="section-heading reveal">
+          <p class="eyebrow">One destination. Four expressions.</p>
+          <h2 id="collection-title">The Yart <em>Collection</em></h2>
+          <p>Distinct worlds, composed as one seamless Carpathian experience.</p>
+        </header>
+
+        <div class="art-grid">
+          <article class="art-card art-card-hotel depth reveal" data-depth="5">
+            <img src="assets/resort_exterior.png" alt="Yart mountain hotel and lodge">
+            <div class="art-overlay"></div>
+            <div class="art-copy"><span>01</span><p>The ART of</p><h3>Hospitality</h3><small>Hotels &amp; private stays</small></div>
+            <button class="art-open" type="button" data-experience="hospitality" aria-label="Explore Yart Hospitality">&#8599;</button>
           </article>
-          <article>
-            <span>A3</span>
-            <p>architectural and interior drawing format</p>
+          <article class="art-card art-card-wellness depth reveal" data-depth="5">
+            <img src="assets/spa_interior.png" alt="Yart spa and longevity retreat">
+            <div class="art-overlay"></div>
+            <div class="art-copy"><span>02</span><p>The ART of</p><h3>Wellness</h3><small>Spa, longevity &amp; beauty</small></div>
+            <button class="art-open" type="button" data-experience="wellness" aria-label="Explore Yart Wellness">&#8599;</button>
           </article>
-          <article>
-            <span>4h 7m</span>
-            <p>road connection shown from Lviv</p>
+          <article class="art-card art-card-living depth reveal" data-depth="5">
+            <img src="assets/yart-living-v1.png" alt="Warm private Yart villa interior overlooking the Carpathians">
+            <div class="art-overlay"></div>
+            <div class="art-copy"><span>03</span><p>The ART of</p><h3>Living</h3><small>Villas &amp; apartments</small></div>
+            <button class="art-open" type="button" data-experience="living" aria-label="Explore Yart Living">&#8599;</button>
           </article>
-          <article>
-            <span>7 yr</span>
-            <p>payback marker shown in the financial snapshot</p>
+          <article class="art-card art-card-dining depth reveal" data-depth="5">
+            <img src="assets/yart-dining-v1.png" alt="Candlelit Yart dining room overlooking the Carpathians">
+            <div class="art-overlay"></div>
+            <div class="art-copy"><span>04</span><p>The ART of</p><h3>Dining</h3><small>Restaurants &amp; food court</small></div>
+            <button class="art-open" type="button" data-experience="dining" aria-label="Explore Yart Dining">&#8599;</button>
           </article>
         </div>
       </section>
 
-      <section class="concept section-band">
-        <div class="section-inner concept-layout">
-          <div class="text-stack concept-copy">
-            <p class="eyebrow">Concept</p>
-            <h2>Your mountain home</h2>
-            <p>
-              The original concept frames the resort as a modern haven of warmth, calm,
-              and renewal, refined by nature, with quiet luxury shaped around private
-              stays, wellness, and timeless mountain rituals.
-            </p>
-            <div class="concept-notes" aria-label="Concept pillars">
-              <article>
-                <span>01</span>
-                <strong>Warmth</strong>
-                <p>Interior-led hospitality with soft light, natural materials, and a slower pace.</p>
-              </article>
-              <article>
-                <span>02</span>
-                <strong>Calm</strong>
-                <p>Landscape, spa, and residences composed around privacy and recovery.</p>
-              </article>
-              <article>
-                <span>03</span>
-                <strong>Renewal</strong>
-                <p>A resort rhythm that feels intimate in winter, alive in summer, and premium year round.</p>
-              </article>
-            </div>
-          </div>
-          <div class="concept-stage" aria-label="AVG concept visuals">
-            <figure class="concept-card concept-card-main reveal-on-scroll">
-              <img src="assets/resort_exterior.png" alt="AVG luxury resort exterior at golden hour">
-            </figure>
-            <figure class="concept-card reveal-on-scroll" style="--depth-x: 12px; --depth-y: -12px">
-              <img src="assets/spa_interior.png" alt="AVG luxury resort spa interior">
-            </figure>
-            <figure class="concept-card concept-card-plan reveal-on-scroll">
-              <img src="assets/pdf/page-12.png" alt="AVG resort masterplan page">
-            </figure>
-            <div class="concept-seal" aria-hidden="true">
-              <span>AVG</span>
-              <strong>Refined by nature</strong>
-            </div>
-          </div>
+      <section class="rituals" id="rituals" aria-labelledby="rituals-title">
+        <div class="ritual-visual">
+          <figure class="ritual-image is-active" data-ritual-image="0"><img src="assets/golden_hour_hero.png" alt=""></figure>
+          <figure class="ritual-image" data-ritual-image="1"><img src="assets/spa_interior.png" alt=""></figure>
+          <figure class="ritual-image" data-ritual-image="2"><img src="assets/yart-dining-v1.png" alt=""></figure>
+          <figure class="ritual-image" data-ritual-image="3"><img src="assets/yart-living-v1.png" alt=""></figure>
+          <div class="ritual-wash" aria-hidden="true"></div>
+          <div class="ritual-visual-meta"><span>Current ritual</span><strong>First light</strong></div>
+          <div class="ritual-index" aria-hidden="true"><i></i><span>01</span><span>04</span></div>
+        </div>
+        <div class="ritual-copy">
+          <header class="ritual-heading reveal">
+            <p class="eyebrow">A year written in rituals</p>
+            <h2 id="rituals-title">Not an itinerary.<br><em>A rhythm.</em></h2>
+            <p>Yart is remembered through small ceremonies: light, water, gathering and the quiet return to oneself.</p>
+          </header>
+          <article class="ritual-step is-active reveal" data-ritual="0" tabindex="0">
+            <img class="ritual-mobile-image" src="assets/golden_hour_hero.png" alt="Golden morning light inside a private Carpathian home">
+            <span>01 / Dawn</span><h3>First light</h3>
+            <p>Wake slowly as the mountain sun draws across oak, linen and warm plaster.</p>
+          </article>
+          <article class="ritual-step reveal" data-ritual="1" tabindex="0">
+            <img class="ritual-mobile-image" src="assets/spa_interior.png" alt="Mountain spa overlooking snow-capped peaks">
+            <span>02 / Stillness</span><h3>A ritual of water</h3>
+            <p>Heat, mineral water and open horizons return the body to its natural pace.</p>
+          </article>
+          <article class="ritual-step reveal" data-ritual="2" tabindex="0">
+            <img class="ritual-mobile-image" src="assets/yart-dining-v1.png" alt="Candlelit Carpathian dining table at dusk">
+            <span>03 / Gathering</span><h3>The table at dusk</h3>
+            <p>Local ingredients, shared stories and firelight bring modern hospitality back to its roots.</p>
+          </article>
+          <article class="ritual-step reveal" data-ritual="3" tabindex="0">
+            <img class="ritual-mobile-image" src="assets/yart-living-v1.png" alt="Serene private villa interior in evening light">
+            <span>04 / Return</span><h3>The quiet after</h3>
+            <p>End where comfort becomes instinctive and the Carpathian horizon feels entirely your own.</p>
+          </article>
         </div>
       </section>
 
-      <section id="location" class="location section-light" aria-labelledby="location-title">
-        <div class="section-inner location-layout">
-          <div class="text-stack location-copy">
-            <p class="eyebrow">Location And Access</p>
-            <h2 id="location-title">A Carpathian resort base with regional reach</h2>
-            <p>
-              The project is positioned in the Yablunytsya area, close to established
-              tourism demand and connected to key western Ukrainian cities by road,
-              railway, and airport networks.
-            </p>
-            <div class="route-grid premium-routes">
-              <article><small>01</small><strong>Lviv</strong><span>4h 7m route shown</span></article>
-              <article><small>02</small><strong>Ternopil</strong><span>3h 22m route shown</span></article>
-              <article><small>03</small><strong>Chernivtsi</strong><span>2h 37m route shown</span></article>
-              <article><small>04</small><strong>Kyiv</strong><span>9h 13m route shown</span></article>
-            </div>
+      <section class="statement-panel">
+        <p class="eyebrow light">Our design promise</p>
+        <blockquote class="reveal">Curved by nature.<br><em>Crafted for premium.</em></blockquote>
+        <div class="statement-orbit" aria-hidden="true"><span>Y</span></div>
+      </section>
+
+      <section class="place section" id="place" aria-labelledby="place-title">
+        <div class="place-copy reveal">
+          <p class="eyebrow">The place</p>
+          <h2 id="place-title">Your private escape under the <em>Carpathian sky.</em></h2>
+          <p>Set in the Yablunytsya area, Yart is close to established mountain tourism and connected to the cultural gateways of western Ukraine.</p>
+          <div class="route-list" aria-label="Travel times">
+            <div><strong>Lviv</strong><span>4h 07m</span></div>
+            <div><strong>Ternopil</strong><span>3h 22m</span></div>
+            <div><strong>Chernivtsi</strong><span>2h 37m</span></div>
+            <div><strong>Kyiv</strong><span>9h 13m</span></div>
           </div>
-          <div class="location-stage" aria-label="Regional access map">
-            <figure class="map-panel location-map-panel">
-              <img src="assets/pdf/page-06.png" alt="Location map showing Yablunytsya and regional connections">
-            </figure>
-            <div class="location-access-card">
-              <span>Yablunytsya Area</span>
-              <strong>Mountain resort gateway</strong>
-              <p>Tourism demand, road access, and airport networks converge into one investable base.</p>
-            </div>
-            <div class="location-compass" aria-hidden="true">AVG</div>
-          </div>
+        </div>
+        <div class="place-map depth reveal" data-depth="6" role="img" aria-label="Animated topographic portrait of the Yablunytsya site">
+          <canvas id="terrain-map" aria-hidden="true"></canvas>
+          <div class="map-topline"><span>Carpathian altitude study</span><span>Live terrain</span></div>
+          <div class="map-pin"><i></i><strong>Yablunytsya</strong><span>Yart Collection</span></div>
+          <div class="map-coordinates"><span>48.31 N</span><span>24.48 E</span></div>
+          <div class="map-scale" aria-hidden="true"><i></i><span>1 km</span></div>
         </div>
       </section>
 
-      <section class="masterplan section-fill" aria-labelledby="masterplan-title">
-        <div class="section-inner split reverse">
-          <figure class="map-panel dark-frame">
-            <img src="assets/pdf/page-12.png" alt="AVG resort master plan and functional zoning">
-          </figure>
-          <div class="text-stack">
-            <p class="eyebrow">Master Plan</p>
-            <h2 id="masterplan-title">A complete resort ecosystem</h2>
-            <p>
-              The program combines hospitality, residences, wellness, cultural and
-              community space, landscape attractions, and recreation into one integrated
-              mountain destination.
-            </p>
-            <ul class="feature-list">
-              <li>Hotels and serviced stays</li>
-              <li>Villas, cottages, and chalet-style residences</li>
-              <li>Spa and wellness hub</li>
-              <li>Cultural, community, and landscape attractions</li>
-            </ul>
-          </div>
+      <section class="slogan-ribbon slogan-ribbon-light" aria-label="Sustainable living philosophy">
+        <div class="marquee-track marquee-reverse">
+          <span>Unplug. Reconnect. Sustain.</span><i></i>
+          <span>Harmonizing heritage and habitat.</span><i></i>
+          <span>Living in symmetry with the nature.</span><i></i>
+          <span>Unplug. Reconnect. Sustain.</span><i></i>
+          <span>Harmonizing heritage and habitat.</span><i></i>
+          <span>Living in symmetry with the nature.</span><i></i>
         </div>
       </section>
 
-      <section id="program" class="program section-fill reveal-on-scroll" aria-labelledby="program-title">
-        <div class="premium-edge-bottom" aria-hidden="true"></div>
-        <div class="section-inner">
-          <div class="section-heading">
-            <p class="eyebrow">Architecture And Design</p>
-            <h2 id="program-title">Hospitality, wellness, and private mountain living</h2>
-          </div>
-          <div class="program-grid">
-            <article class="program-card large">
-              <img src="assets/resort_exterior.png" alt="Lodge-style luxury hospitality">
-              <div>
-                <span>Hotel 3</span>
-                <h3>Lodge-style hospitality</h3>
-                <p>Warm textures, lounge spaces, restaurant lobby bar, and landscape-led arrival.</p>
-              </div>
-            </article>
-            <article class="program-card reveal-on-scroll">
-              <img src="assets/spa_interior.png" alt="Spa and wellness hub concept images">
-              <div>
-                <span>Spa And Wellness</span>
-                <h3>Restorative mountain rituals</h3>
-              </div>
-            </article>
-            <article class="program-card reveal-on-scroll">
-              <img src="assets/golden_hour_hero.png" alt="Villa interiors and mountain view concept">
-              <div>
-                <span>Villas</span>
-                <h3>Private stays with open views</h3>
-              </div>
-            </article>
-            <article class="program-card reveal-on-scroll">
-              <img src="assets/resort_exterior.png" alt="Cottage concepts in forest setting">
-              <div>
-                <span>Cottages</span>
-                <h3>Forest-edge retreats</h3>
-              </div>
-            </article>
-            <article class="program-card">
-              <img src="assets/spa_interior.png" alt="Cultural and community hub concept">
-              <div>
-                <span>Cultural Hub</span>
-                <h3>Local identity and gathering</h3>
-              </div>
-            </article>
-          </div>
+      <section class="stewardship section" aria-labelledby="stewardship-title">
+        <figure class="stewardship-image depth reveal" data-depth="5">
+          <img src="assets/pdf/page-12.png" alt="Yart Collection landscape masterplan">
+        </figure>
+        <div class="stewardship-copy reveal">
+          <p class="eyebrow">Land &amp; legacy</p>
+          <h2 id="stewardship-title">Rooted in tradition.<br><em>Built for tomorrow.</em></h2>
+          <p>Landscape, water, hospitality and private living are planned as one living system. Sustaining the land that restores your soul.</p>
+          <ul>
+            <li><span>01</span> Low-impact mountain planning</li>
+            <li><span>02</span> Local materials and craft</li>
+            <li><span>03</span> Year-round community value</li>
+          </ul>
         </div>
       </section>
 
-      <section class="attractions section-band reveal-on-scroll" aria-labelledby="attractions-title">
-        <div class="premium-edge-bottom" aria-hidden="true"></div>
-        <div class="section-inner">
-          <div class="section-heading compact">
-            <p class="eyebrow">Landscape And Recreation</p>
-            <h2 id="attractions-title">Designed around nature, movement, and year-round demand</h2>
-          </div>
-          <div class="image-run">
-            <figure><img src="assets/pdf/page-24.png" alt="Health trail, water areas, and botanical routes"></figure>
-            <figure><img src="assets/pdf/page-39.png" alt="Real estate market outlook regional images"></figure>
-            <figure><img src="assets/pdf/page-40.png" alt="Real estate market outlook nature and tourism images"></figure>
-          </div>
+      <section class="journey section" aria-labelledby="journey-title">
+        <header class="section-heading reveal">
+          <p class="eyebrow">The journey</p>
+          <h2 id="journey-title">From vision to <em>place.</em></h2>
+        </header>
+        <div class="journey-line" aria-hidden="true"><span></span></div>
+        <div class="journey-steps">
+          <article class="reveal"><b>01</b><h3>Land</h3><p>Secure the mountain setting and its long-term development base.</p></article>
+          <article class="reveal"><b>02</b><h3>Masterplan</h3><p>Compose hospitality, wellness, living and dining around the landscape.</p></article>
+          <article class="reveal"><b>03</b><h3>Investment</h3><p>Translate the collection into an investable, enduring destination.</p></article>
+          <article class="reveal"><b>04</b><h3>Implementation</h3><p>Move from vision ownership into delivery with a dedicated team.</p></article>
         </div>
       </section>
 
-      <section id="investment" class="investment section-light reveal-on-scroll" aria-labelledby="investment-title">
-        <div class="premium-edge-top" aria-hidden="true"></div>
-        <div class="premium-edge-bottom" aria-hidden="true"></div>
-        <div class="section-inner split">
-          <div class="text-stack">
-            <p class="eyebrow">Investment Highlights</p>
-            <h2 id="investment-title">A hospitality-led destination with financial structure</h2>
-            <p>
-              The deck positions AVG as an investable mixed-use resort destination, with
-              target audiences, phased delivery, market outlook, and financial highlights
-              documented alongside the design concept.
-            </p>
-            <div class="metric-stack">
-              <article><strong>70/30</strong><span>loan-to-value marker shown</span></article>
-              <article><strong>5%</strong><span>investment and discount-rate markers shown</span></article>
-              <article><strong>7 years</strong><span>payback period marker shown</span></article>
-            </div>
-          </div>
-          <figure class="map-panel dark-frame">
-            <img src="assets/pdf/page-35.png" alt="Financial snapshot from AVG resort deck">
-          </figure>
+      <section class="contact" id="contact">
+        <div class="contact-copy reveal">
+          <p class="eyebrow light">Private enquiries</p>
+          <h2>Become part of<br><em>the Yart story.</em></h2>
+          <p>Register your interest for project updates, partnership conversations and private presentations.</p>
         </div>
-      </section>
-
-      <section class="market section-fill reveal-on-scroll" aria-labelledby="market-title">
-        <div class="premium-edge-bottom" aria-hidden="true"></div>
-        <div class="section-inner">
-          <div class="section-heading">
-            <p class="eyebrow">Market Context</p>
-            <h2 id="market-title">Regional divergence, growth, and investor interest</h2>
-          </div>
-          <div class="market-grid">
-            <figure><img src="assets/pdf/page-41.png" alt="Demand drivers, free growth, rising costs, and investor interest"></figure>
-            <div class="market-copy">
-              <p>
-                The real estate market outlook pages emphasize tourism growth, regional
-                demand, government support, and rising investor attention around the
-                Carpathian resort corridor.
-              </p>
-              <a class="button secondary light creepy-button" href="#timeline">
-                <span class="creepy-eyes" aria-hidden="true">
-                  <span class="creepy-eye"><span class="creepy-pupil"></span></span>
-                  <span class="creepy-eye"><span class="creepy-pupil"></span></span>
-                </span>
-                <span class="button-label">See Delivery Plan</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="timeline" class="delivery delivery-premium section-fill reveal-on-scroll" aria-labelledby="timeline-title">
-        <div class="section-inner">
-          <div class="delivery-header">
-            <div class="section-heading">
-              <p class="eyebrow">Project Delivery</p>
-              <h2 id="timeline-title">From land acquisition to implementation team</h2>
-            </div>
-            <div class="delivery-copy">
-              <p>
-                A staged delivery path turns the resort vision into an investable,
-                buildable destination: secure the land, refine the masterplan, document
-                the project, activate investment, and hand work to the implementation team.
-              </p>
-            </div>
-          </div>
-          <div class="delivery-showcase">
-            <div class="delivery-roadmap" aria-label="Project delivery sequence">
-              <article class="is-active" data-step="0">
-                <span>01</span>
-                <strong>Land Acquisition</strong>
-                <p>Secure the strategic mountain site and establish the development base.</p>
-              </article>
-              <article data-step="1">
-                <span>02</span>
-                <strong>Master Plan</strong>
-                <p>Shape zoning, hospitality components, wellness, residences, and recreation.</p>
-              </article>
-              <article data-step="2">
-                <span>03</span>
-                <strong>Investment Phase</strong>
-                <p>Translate the concept into financial, market, and investor-facing materials.</p>
-              </article>
-              <article data-step="3">
-                <span>04</span>
-                <strong>Implementation Team</strong>
-                <p>Move from vision ownership into execution with defined delivery roles.</p>
-              </article>
-            </div>
-            <div class="delivery-visuals">
-              <figure class="delivery-visual delivery-visual-main is-active" data-step="0">
-                <img src="assets/pdf/page-48.png" alt="Project timeline with seven phases">
-                <figcaption>01 / Land acquisition path</figcaption>
-              </figure>
-              <figure class="delivery-visual delivery-visual-team" data-step="1">
-                <img src="assets/pdf/page-12.png" alt="AVG resort master plan and functional zoning">
-                <figcaption>02 / Master plan and zoning</figcaption>
-              </figure>
-              <figure class="delivery-visual delivery-visual-concept" data-step="2">
-                <img src="assets/pdf/page-35.png" alt="Financial snapshot from AVG resort deck">
-                <figcaption>03 / Investment structure</figcaption>
-              </figure>
-              <figure class="delivery-visual delivery-visual-team" data-step="3">
-                <img src="assets/pdf/page-50.png" alt="Implementation team structure">
-                <figcaption>04 / Implementation team</figcaption>
-              </figure>
-            </div>
-          </div>
-        </div>
+        <form class="contact-form reveal">
+          <label><span>Your name</span><input type="text" name="name" autocomplete="name" required></label>
+          <label><span>Email address</span><input type="email" name="email" autocomplete="email" required></label>
+          <label><span>I am interested in</span><select name="interest"><option>Private presentation</option><option>Hospitality partnership</option><option>Residence ownership</option><option>Investment opportunity</option></select></label>
+          <button class="button button-light" type="submit">Send private enquiry <span aria-hidden="true">&#8599;</span></button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
       </section>
     </main>
 
+    <dialog class="experience-dialog" aria-labelledby="experience-dialog-title">
+      <div class="experience-dialog-shell">
+        <figure class="dialog-visual">
+          <img src="assets/resort_exterior.png" alt="Yart Collection hospitality experience">
+          <div class="dialog-visual-shade" aria-hidden="true"></div>
+          <span class="dialog-image-index">01</span>
+          <p>Yart Collection<br>Carpathians</p>
+        </figure>
+        <section class="dialog-content">
+          <button class="dialog-close" type="button" aria-label="Close experience">
+            <span></span><span></span>
+          </button>
+          <div class="dialog-count"><span>01</span><i></i><span>04</span></div>
+          <p class="eyebrow dialog-eyebrow">The ART of</p>
+          <h2 id="experience-dialog-title">Hospitality</h2>
+          <p class="dialog-lead">A stay shaped around attention, privacy and the unhurried character of the mountains.</p>
+          <ul class="dialog-details">
+            <li><span>01</span>Signature hotel suites</li>
+            <li><span>02</span>Private forest cabins</li>
+            <li><span>03</span>Concierge-led stays</li>
+          </ul>
+          <blockquote>Ancient roots. Modern comforts. Pure Carpathians.</blockquote>
+          <div class="dialog-actions">
+            <a class="button dialog-enquire" href="#contact">Private enquiry <span aria-hidden="true">&#8599;</span></a>
+            <div class="dialog-nav" aria-label="Browse collection">
+              <button type="button" data-dialog-nav="previous" aria-label="Previous experience">&#8592;</button>
+              <button type="button" data-dialog-nav="next" aria-label="Next experience">&#8594;</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </dialog>
+
     <footer class="site-footer">
-      <p>AVG Mixed-Use Resort Development</p>
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">Y</span><span class="brand-name">Yart <i>Collection</i></span></a>
+      <p>Conscious spaces. Soulful escapes.</p>
+      <div><a href="#collection">Collection</a><a href="#place">Location</a><a href="#contact">Enquiries</a></div>
+      <small>&copy; 2026 Yart Collection</small>
     </footer>
 
-    <!-- Custom Premium Cursor -->
-    <div class="custom-cursor" aria-hidden="true"></div>
-    <div class="custom-cursor-ring" aria-hidden="true"></div>
-
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
     <script src="app.js"></script>
   </body>
 </html>
